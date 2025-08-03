@@ -1,0 +1,7 @@
+streamlit
+yfinance
+numpy
+joblib
+scikit-learn
+plotly
+scikit-learn
